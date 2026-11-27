@@ -11,3 +11,4 @@ videos/
 uso-viento/.env
 uso-viento/app/telegram_chats.json
 Claude outputs/
+_to_delete/
